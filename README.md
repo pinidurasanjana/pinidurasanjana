@@ -29,7 +29,7 @@
 
 - 🌱 I’m currently learning **Java,React,Springboot**
 
-- 👯 I'm and Undergraduate at **IIT**
+- 👯 I'm an Undergraduate at **IIT**
 
 - 💬 Ask me about **Web Development|Java**
 
